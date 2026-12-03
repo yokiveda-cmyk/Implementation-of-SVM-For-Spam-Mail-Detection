@@ -20,8 +20,8 @@ To write a program to implement the SVM For Spam Mail Detection.
 ## Program:
 ```
 Program to implement the SVM For Spam Mail Detection.
-Developed by: KABELAN G K
-RegisterNumber: 24900985
+Developed by: YOKESH V
+RegisterNumber: 212225040501
 ```
 ```
 import chardet
